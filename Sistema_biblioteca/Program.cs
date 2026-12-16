@@ -10,7 +10,17 @@ namespace Sistema_Biblioteca
             Console.WriteLine(user1);
 
             Livro livro1 = new Livro(1, "Capitães da areia", "Jorge Amado", "Sem descrição");
-            Console.WriteLine(livro1);
+            //Console.WriteLine(livro1);
+
+            Biblioteca biblioteca = Biblioteca.Instancia;
+
+            biblioteca.Post_Livro(livro1);
+
+            foreach (var livro in biblioteca.Get_Livros())
+            {
+                Console.WriteLine(livro);
+            }
+            
         }
     }
 }
