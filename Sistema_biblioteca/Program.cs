@@ -1,0 +1,13 @@
+﻿using Sistema_biblioteca.Entidade;
+
+namespace Sistema_Biblioteca
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Usuario user1 = new Usuario(1, "Matheus", "gdmatheus12@gmail.com", "1234", true, Role.Administrador);
+            Console.WriteLine(user1);
+        }
+    }
+}
