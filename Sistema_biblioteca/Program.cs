@@ -8,6 +8,9 @@ namespace Sistema_Biblioteca
         {
             Usuario user1 = new Usuario(1, "Matheus", "gdmatheus12@gmail.com", "1234", true, Role.Administrador);
             Console.WriteLine(user1);
+
+            Livro livro1 = new Livro(1, "Capitães da areia", "Jorge Amado", "Sem descrição");
+            Console.WriteLine(livro1);
         }
     }
 }

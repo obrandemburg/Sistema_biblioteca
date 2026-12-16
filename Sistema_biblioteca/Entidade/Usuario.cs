@@ -6,31 +6,31 @@ namespace Sistema_biblioteca.Entidade
 {
     public class Usuario
     {
-        private int ID;
-        private string Nome;
-        private string Email;
-        private string Senha;
-        private bool Status;
-        private Role Cargo;
+        private int _ID;
+        private string _Nome;
+        private string _Email;
+        private string _Senha;
+        private bool _Status;
+        private Role _Cargo;
 
         public Usuario(int id, string nome, string email, string senha, bool status, Role cargo)
         {
-            this.ID = id;
-            this.Nome = nome;
-            this.Email = email;
-            this.Senha = senha;
-            this.Status = status;
-            this.Cargo = cargo;
+            this._ID = id;
+            this._Nome = nome;
+            this._Email = email;
+            this._Senha = senha;
+            this._Status = status;
+            this._Cargo = cargo;
         }
 
         public override string ToString()
         {
             return "Dados do usuário:\n" +
-                "\nID: " + this.ID +
-                "\nNome: " + this.Nome +
-                "\nEmail: " + this.Email +
-                "\nStatus: " + this.Status +
-                "\nCargo: " + this.Cargo;
+                "\nID: " + this._ID +
+                "\nNome: " + this._Nome +
+                "\nEmail: " + this._Email +
+                "\nStatus: " + this._Status +
+                "\nCargo: " + this._Cargo;
         }
 
     }
